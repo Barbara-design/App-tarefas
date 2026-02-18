@@ -1,0 +1,104 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: red;
+}
+
+.input-container,
+.categoria-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+input,
+select {
+  flex: 1;
+  min-width: 150px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #667eea;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tarefa-topo {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tarefa-botoes {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.status-pendente {
+  color: red;
+  font-weight: bold;
+}
+
+.status-finalizado {
+  color: green;
+  font-weight: bold;
+  text-decoration: line-through;
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+  .container {
+    padding: 15px;
+  }
+
+  button {
+    flex: 1;
+  }
+}

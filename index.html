@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Lista de tarefas</title>
+    <link
+      rel="stylesheet"
+      href="style.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/4b6f3f0f5c.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Lista de tarefas</h1>
+
+      <!-- Categoria -->
+      <div class="categoria-container">
+        <select id="categoriaSelect"></select>
+        <button onclick="adicionarCategoria()">+ Categoria</button>
+        <button onclick="editarCategoria()">Editar</button>
+        <button onclick="excluirCategoria()">Excluir</button>
+      </div>
+
+      <!-- Campo adicionar tarefa -->
+      <div class="input-container">
+        <input
+          type="text"
+          id="novaTarefa"
+          placeholder="Acrescentar tarefa"
+        />
+        <button onclick="adicionarTarefa()">Adicionar</button>
+      </div>
+
+      <!-- Lista Geral -->
+      <ul id="listaTarefas"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
